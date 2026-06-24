@@ -36,23 +36,6 @@ Tenho experiência com **bancos de dados relacionais (SQL)** e estou sempre evol
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
 
 
-
-<img 
-    align="left" 
-    alt="SQL Server"
-    title="SQL Server" 
-    width="32px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
-          
-<img 
-    align="left" 
-    alt="Oracle"
-    title="Oracle" 
-    width="32px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
-
 <img 
     align="left" 
     alt="Git"
@@ -60,16 +43,7 @@ Tenho experiência com **bancos de dados relacionais (SQL)** e estou sempre evol
     width="32px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-
-<img 
-    align="left" 
-    alt="GitHub Actions"
-    title="GitHub Actions" 
-    width="32px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />
-
-
+    
 <br/>
 <br/>
 
